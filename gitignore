@@ -1,0 +1,15 @@
+# Dataset (not part of the submission)
+data/seg/
+data/*.zip
+seg/
+seg.zip
+
+# Training outputs written by the notebook
+results/
+
+# Python / Jupyter / macOS
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
