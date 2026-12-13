@@ -4,7 +4,7 @@ Image classification (buildings, desert, forest, glacier, mountain, sea and stre
 
 ## Contents
 
-- `notebook/DSCI552_Final_Project_Submit.ipynb`: the executed notebook (Google Colab, T4 GPU) with all outputs saved.
+- `notebook/Khan_MohammadAyaan_DSCI552_Final_Project`: the executed notebook (Google Colab, T4 GPU) with all outputs saved.
 
 ## Dataset (not included)
 
@@ -54,7 +54,7 @@ Dense (256, ReLU, L2) → BatchNorm → Dropout (0.2) → Dense (7, softmax, L2)
 | VGG16 | 0.9056 | 0.9075 | 0.9074 | 0.9070 | 0.9919 |
 | EfficientNetB0 | 0.9044 | 0.9093 | 0.9057 | 0.9065 | 0.9922 |
 
-AUC denotes macro one-vs-rest AUC. ResNet100 achieved the best performance (just). The 95% bootstrap confidence interval for the difference in F1 scores between ResNet100 and ResNet50 is [0.23, 1.64] percentage points, which does not include zero. Note that each model was trained once – hence the bootstrap only accounts for variability in test data samples – not across different model trainings.
+AUC denotes macro one-vs-rest AUC. ResNet100 achieved the best performance (just). The 95% bootstrap confidence interval for the difference in F1 scores between ResNet100 and ResNet50 is [0.23, 1.64] percentage points, which does not include zero. 
 
 For both ResNet50 and EfficientNetB0, the model achieved its lowest validation loss in epoch 1. Model weights from epoch 1 were therefore analysed. Training continued until the minimum 20 epochs (before early stopping was triggered).
 
@@ -66,4 +66,4 @@ To install required packages:
 pip install tensorflow numpy pandas scikit-learn matplotlib pillow jinja2
 ```
 
-Place your data in the folder specified by `DATA_DIR` (or alter this variable). Finally execute all the cells in the notebook. Training the four models together took about 4 hours on a T4 graphics card. Model results are stored in the `results/` folder. Unless `FORCE_RETRAIN` is set to `True` in the configuration cell, models with stored results are not re-trained.
+Place your data in the folder specified by `DATA_DIR` (or alter this variable). Finally execute all the cells in the notebook. Training the four models together took about 4 hours on a T4 graphics card. 
