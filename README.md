@@ -4,7 +4,7 @@ Image classification (buildings, desert, forest, glacier, mountain, sea and stre
 
 ## Contents
 
-- `notebook/Khan_MohammadAyaan_DSCI552_Final_Project`: the executed notebook (Google Colab, T4 GPU) with all outputs saved.
+- `notebook/Khan_MohammadAyaan_DSCI552_Final_Project.ipynb`: the executed notebook (Google Colab, T4 GPU) with all outputs saved.
 
 ## Dataset (not included)
 
